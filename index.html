@@ -4,6 +4,17 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>中国历代帝王量化榜单 · 秦始皇至溥仪 (v1.2 全量230帝)</title>
+<meta name="description" content="系统梳理自秦始皇至宣统帝溥仪 230 位主流正统帝王，基于 v1.2 五维加权 + 风险扣分模型的跨朝代交互式量化榜单与 1v1 雷达 PK。" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b43628'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='38' font-family='serif' font-weight='bold' fill='%23ffffff'%3E%E5%B8%9D%3C/text%3E%3C/svg%3E" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="中国历代帝王量化榜单 · 秦始皇至溥仪 (v1.2)" />
+<meta property="og:description" content="230 位主流正统帝王五维量化评分、11 种一键切榜、多维交叉筛选与双帝 1v1 雷达 PK。" />
+<meta property="og:url" content="https://tingdall.github.io/chinese-emperors-ranking/" />
+<meta property="og:image" content="https://tingdall.github.io/chinese-emperors-ranking/docs/images/preview-ranking.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="中国历代帝王量化榜单 · 秦始皇至溥仪 (v1.2)" />
+<meta name="twitter:description" content="230 位主流正统帝王五维量化评分、11 种一键切榜、多维交叉筛选与双帝 1v1 雷达 PK。" />
+<meta name="twitter:image" content="https://tingdall.github.io/chinese-emperors-ranking/docs/images/preview-ranking.png" />
 <style>
   :root {
     --bg: #f6f4ef;
@@ -878,8 +889,8 @@ const GRADES = ['S', 'A+', 'A', 'B', 'C', 'D', 'F', 'N/A'];
 // Hot curated + dynamic tags
 const CURATED_TAGS = [
   '开国', '大一统', '盛世', '中兴', '亡国', '幼帝', '权臣傀儡', '英年早逝',
-  '文字狱', '宦官专权', '外戚专权', '门阀妥协', '穷兵黩武', '败光盛世',
-  '勤政节俭', '荒淫', '特例奠基', '在位不满3年'
+  '宦官专权', '外戚专权', '门阀妥协', '穷兵黩武', '败光盛世',
+  '勤政节俭', '特例奠基', '在位不满3年'
 ];
 
 // App State
@@ -1629,7 +1640,11 @@ window.jumpToDynasty = function(d) {
 };
 
 function exportFilteredCsv() {
-  const list = state.currentList.length ? state.currentList : EMPERORS;
+  if (!state.currentList.length) {
+    alert('当前筛选结果为空，请先调整筛选条件后再导出。');
+    return;
+  }
+  const list = state.currentList;
   const cols = ['编号','朝代','历史时期','帝号','姓名','年号','在位起止','在位年数','实际亲政','生卒年份','享年','继位方式','初始局势','核心标签','文治(25)','武功(25)','增量(20)','危机(15)','遗产(15)','五维基础分','风险扣分','综合得分','最终评级','全史排名','主要功绩','主要黑点','一句话定评'];
   const esc = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
   const lines = [cols.map(esc).join(',')];

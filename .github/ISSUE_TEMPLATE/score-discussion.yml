@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢参与讨论！本项目为**可检验的量化实验**，而非唯一史学定论。为了让讨论更聚焦，请尽量基于 [v1.2 方法论白皮书](../blob/main/docs/METHODOLOGY_v1.2.md) 中的具体维度展开。
+        感谢参与讨论！本项目为**可检验的量化实验**，而非唯一史学定论。为了让讨论更聚焦，请尽量基于 [v1.2 方法论白皮书](https://github.com/tingdall/chinese-emperors-ranking/blob/main/docs/METHODOLOGY_v1.2.md) 中的具体维度展开。
   - type: input
     id: emperor
     attributes:

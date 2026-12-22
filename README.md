@@ -4,7 +4,6 @@
 
 ## 🌐 在线交互式榜单（GitHub Pages）
 
-部署开启 GitHub Pages 后，可直接访问：
 *   **在线体验地址：** [https://tingdall.github.io/chinese-emperors-ranking/](https://tingdall.github.io/chinese-emperors-ranking/)
 
 ![中国历代帝王量化榜单网页预览](./docs/images/preview-ranking.png)
@@ -49,7 +48,7 @@
 
 采用 **历史影响导向，兼顾民生治理导向** 的复合评分模型：
 
-$$	ext{综合得分} = 	ext{文治(25)} + 	ext{武功(25)} + 	ext{起点增量(20)} + 	ext{权控危机(15)} + 	ext{文明遗产(15)} + 	ext{风险扣分(0至-15)}$$
+$$\text{综合得分} = \text{文治(25)} + \text{武功(25)} + \text{起点增量(20)} + \text{权控危机(15)} + \text{文明遗产(15)} + \text{风险扣分(0至-15)}$$
 
 完整收录口径、v1.1 战败/岁币与仁政封顶红线、v1.2 首创溢价与结构妥协规则，请查阅：
 👉 **[《中国历代帝王量化评分方法论白皮书（v1.2）》](./docs/METHODOLOGY_v1.2.md)**
