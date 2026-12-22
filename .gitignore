@@ -1,0 +1,14 @@
+# Local agent handoff & temporary files (do not publish)
+HANDOFF_TO_ANTIGRAVITY.md
+*.tmp
+~$*.xlsx
+~$*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
