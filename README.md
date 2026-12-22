@@ -7,6 +7,8 @@
 部署开启 GitHub Pages 后，可直接访问：
 *   **在线体验地址：** [https://tingdall.github.io/chinese-emperors-ranking/](https://tingdall.github.io/chinese-emperors-ranking/)
 
+![中国历代帝王量化榜单网页预览](./docs/images/preview-ranking.png)
+
 **交互式网页核心功能：**
 *   **11 种一键切榜：** 综合总榜、纯文治榜、纯武功榜、逆袭增量榜、权控危机榜、文明遗产榜、扣分最狠榜、倒数昏君榜、编年历史序、在位时长榜、长寿享年榜。
 *   **多维交叉筛选：** 全文搜索（帝号/姓名/年号/功过/标签）、历史时期/朝代下拉、评级多选、**多标签交集 (AND) / 并集 (OR)** 组合检索，支持一键导出当前筛选结果为 CSV。
@@ -76,3 +78,14 @@ $$	ext{综合得分} = 	ext{文治(25)} + 	ext{武功(25)} + 	ext{起点增量(2
 
 *   [x] **Phase 1（v1.2 已完成）：** 主流正统派 230 帝全量建档、评分校准、Excel 联动底稿、离线/在线交互式榜单网页与 GitHub Pages 发布。
 *   [ ] **Phase 2（v2.0 规划中）：** 扩容纳入十六国、十国、西夏、大理、西辽等割据政权至 400+ 帝，支持网页端一键切换“主流正统版 / 全量扩容版”。
+
+完整版本变更与后续评分校准记录见：[CHANGELOG.md](./CHANGELOG.md)。
+
+---
+
+## 💬 说明与参与讨论（Issues）
+
+本项目是一项基于公开史料与统一量化规则的**可讨论实验**，而非唯一史学定论。欢迎通过 GitHub Issues 参与共建：
+
+*   **觉得某位帝王打分不合理？** 请使用「[评分争议与权重讨论](https://github.com/tingdall/chinese-emperors-ranking/issues/new?template=score-discussion.yml)」模板，注明具体维度与横向对比理由。
+*   **发现年号、在位时间或页面 Bug？** 请使用「[史实勘误与数据纠错](https://github.com/tingdall/chinese-emperors-ranking/issues/new?template=historical-errata.yml)」模板，附史料出处便于核验修正。

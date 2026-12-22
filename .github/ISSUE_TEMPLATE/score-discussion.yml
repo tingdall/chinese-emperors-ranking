@@ -1,0 +1,46 @@
+name: 评分争议与权重讨论
+description: 针对某位帝王的五维得分、风险扣分或整体权重规则提出不同意见
+title: "[评分讨论] 朝代-帝号："
+labels: ["score-discussion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢参与讨论！本项目为**可检验的量化实验**，而非唯一史学定论。为了让讨论更聚焦，请尽量基于 [v1.2 方法论白皮书](../blob/main/docs/METHODOLOGY_v1.2.md) 中的具体维度展开。
+  - type: input
+    id: emperor
+    attributes:
+      label: 涉及帝王（朝代 / 常用帝号 / 姓名）
+      placeholder: 例如：西汉 · 汉武帝 · 刘彻
+    validations:
+      required: true
+  - type: dropdown
+    id: dimension
+    attributes:
+      label: 主要争议维度
+      multiple: true
+      options:
+        - 文治（25分）
+        - 武功（25分）
+        - 起点增量（20分）
+        - 权控危机（15分）
+        - 文明遗产（15分）
+        - 风险扣分（0至-15分）
+        - 整体规则/权重建议
+    validations:
+      required: true
+  - type: input
+    id: suggestion
+    attributes:
+      label: 当前得分 → 建议调整区间
+      placeholder: 例如：武功 23.0 → 24.0，或风险扣分 -6.0 → -4.5
+    validations:
+      required: false
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: 史实依据与横向对比
+      description: 请列举关键史实或参照同档次帝王的对比理由
+      placeholder: 对比同朝代/同时期/同分档帝王，说明为何应上调或下调……
+    validations:
+      required: true

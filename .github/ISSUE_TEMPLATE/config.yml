@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 在线交互式榜单（GitHub Pages）
+    url: https://tingdall.github.io/chinese-emperors-ranking/
+    about: 直接在线查阅 230 帝榜单、雷达图与 1v1 PK
+  - name: v1.2 评分方法论白皮书
+    url: https://github.com/tingdall/chinese-emperors-ranking/blob/main/docs/METHODOLOGY_v1.2.md
+    about: 发起评分讨论前，可先查阅五维权重与扣分红线

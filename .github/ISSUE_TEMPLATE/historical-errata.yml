@@ -1,0 +1,36 @@
+name: 史实勘误与数据纠错
+description: 反馈年号、在位时间、享年、姓名、错别字或页面展示 Bug
+title: "[勘误] 朝代-帝号："
+labels: ["bug", "errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮助校对！请注明出错的文件或网页位置，方便快速定位与修复。
+  - type: dropdown
+    id: location
+    attributes:
+      label: 问题所在位置
+      multiple: true
+      options:
+        - 在线榜单网页（index.html）
+        - JSON 数据源（data/emperors_v1.2_230.json）
+        - CSV 表格（data/emperors_v1.2_230.csv）
+        - Excel 底稿
+        - 文档说明（README / METHODOLOGY）
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 错误内容 vs 正确内容
+      placeholder: 例如：某帝在位起止年份当前为 XXXX，据《……》应为 YYYY
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 参考史料或权威出处
+      placeholder: 例如：《二十四史》《资治通鉴》或具体词条链接
+    validations:
+      required: false
