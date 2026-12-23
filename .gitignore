@@ -1,5 +1,5 @@
 # Local agent handoff & temporary files (do not publish)
-HANDOFF_TO_ANTIGRAVITY.md
+HANDOFF_*.md
 *.tmp
 ~$*.xlsx
 ~$*.docx

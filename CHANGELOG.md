@@ -1,10 +1,16 @@
 # 版本迭代与评分校准记录（CHANGELOG）
 
 > 归档仓库：[tingdall/chinese-emperors-ranking](https://github.com/tingdall/chinese-emperors-ranking)  
-> 当前最新版本：**v1.2**（主流正统派 230 帝全量发布，已启用 GitHub Pages）  
-> 方法论基线：[docs/METHODOLOGY_v1.2.md](./docs/METHODOLOGY_v1.2.md)
+> 当前最新版本：**v2.0**（全量扩容版 423 帝 / 79 政权，支持双版本切换，已启用 GitHub Pages）  
+> 方法论基线：[docs/METHODOLOGY_v2.0.md](./docs/METHODOLOGY_v2.0.md)
 
 ---
+
+## v2.0 — 2026-12-23（全量扩容升级 / Phase 2 里程碑）
+
+- **数据全量扩容**：增量纳入 193 位区域政权与加餐包君主（五胡十六国、十国、西夏、大理、西辽、南越、西梁、南明、南诏、渤海及起义/近代附录），总库达 **423 位帝王 / 79 个政权**（279 参评 / 144 N/A）。
+- **交互式网页升级**：`index.html` 新增**双版本一键切换器**（全量 423 帝 / 主流正统 230 帝 / 仅看区域 193 帝）、9 大历史时期、4 类名号级别筛选及 12 组跨朝代经典 1v1 雷达 PK。
+- **保留全部开源优化**：同步更新 `docs/images/preview-ranking.png` v2.0 预览图，保留 `og:image`/`twitter:card` 分享卡片 meta、朱红 SVG `favicon`、免责与讨论引导、`.github/ISSUE_TEMPLATE/` 模板（含绝对链接）及历史 `v1.2` Git Tag 留档。
 
 ## v1.2 — 2026-12-22（首次开源发布 / Phase 1 里程碑）
 
